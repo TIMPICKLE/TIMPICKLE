@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[Projects](#selected-projects) · [Writing](#recent-blog-posts) · [Experience](#experience) · [CSDN Blog](https://blog.csdn.net/dongnihao)
+[Projects](#selected-projects) · [Writing](#recent-blog-posts) · [Experience](#experience) · [Education](#education) · [Tech Blog](https://github.com/TIMPICKLE/tech-blog)
 
 </div>
 
@@ -27,7 +27,7 @@ company: United Imaging Medical Technology
 role: AI Efficiency Program Team
 prev_role: Full Stack Engineer @ WebOIS
 focus: Agent Engineering | Agent Harnesses | DevOps Automation
-blog: https://blog.csdn.net/dongnihao
+blog: https://github.com/TIMPICKLE/tech-blog
 ```
 
 I build agents for software engineering workflows. My recent work focuses on the harness around the model: orchestration, tools, context, permission boundaries, failure handling, and verifiable outcomes.
@@ -77,9 +77,16 @@ A controlled coding-agent workflow triggered by Azure DevOps work-item comments.
 
 A code-smell remediation workflow connecting SonarQube, Claude Code, and Azure DevOps through MCP. The project explores a deterministic outer workflow with an agent-driven repair step, and documents the migration from LangGraph to Microsoft Agent Framework.
 
-### [NMPA Computer Use Agent](https://github.com/TIMPICKLE/nmpa-computer-use-agent)
+### [Playbook Studio](https://github.com/TIMPICKLE/playbook-studio-web)
 
-An experimental Windows browser agent for retrieving public medical-device registration information through screenshots and mouse / keyboard actions. Includes action logs, screenshot history, repeated-action detection, and recovery handling.
+An independent American football tactical workspace for play design, 3D WebGL rehearsal, Coach Film Room teaching, AI-assisted analysis, and team collaboration (5v5 flag and 6–12 player formats).
+
+- **Flat & 3D digital board + Coach Film Room:** instant switch between flat field and WebGL 3D board, timeline pass rehearsal, release/arrival keyframe depth comparisons, and on-device interactive coaching lessons
+- **Dual-engine AI workspace (browser-memory BYOK):** in-board AI assistant with preview-first editing, rehearsal, and one-click undo, alongside zero-key AI matchup analysis (diagram fact briefs, 13 coaching principles, and conditional scenarios)
+- **Madden library & cloud collaboration:** 13 NFL teams / 1,827 plays (1,056 editable), personnel DEPTH CHARTs, Cloudflare Worker + D1 cloud sync with role-based permissions and 20-version history
+- **Agent-ready local deployment:** ships `AGENTS.md` and a 7-phase Agent Skill (`skills/playbook-studio-local-deploy/SKILL.md`) for automated setup
+
+[Live demo](https://playbook-d8gv8tvxiac9ddb6d-1539632452.ap-shanghai.app.tcloudbase.com/editor/index.html) · [English README](https://github.com/TIMPICKLE/playbook-studio-web/blob/main/README.en.md) · [AI guide](https://github.com/TIMPICKLE/playbook-studio-web/blob/main/docs/AI_GUIDE.en.md) · [Engineering note: Loop Agent vs Workflow](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md)
 
 ---
 
@@ -126,29 +133,86 @@ An experimental Windows browser agent for retrieving public medical-device regis
 
 ## 💼 Experience
 
-**United Imaging Medical Technology**
-
-```text
-2024.12 – Present  ·  AI Efficiency Program Team
-  ├─ Agent Architecture & Harness Engineering
-  ├─ GitHub Copilot Enterprise Administration & Rollout
-  ├─ MCP Development
-  └─ AI Tooling
-
-2021.12 – 2024.12  ·  Full Stack Engineer · WebOIS
-  ├─ C# / ASP.NET Core / ABP Framework
-  ├─ Angular / TypeScript
-  └─ HL7 / DICOM Medical Protocol Integration
-```
+<table>
+  <thead>
+    <tr>
+      <th align="left" colspan="2">
+        <strong>United Imaging Medical Technology</strong> &nbsp;·&nbsp; <sub>Shanghai, China &nbsp;|&nbsp; 2021.12 – Present</sub>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="200" valign="top">
+        <strong>2024.12 – Present</strong><br/><br/>
+        <img src="https://img.shields.io/badge/Current_Role-667EEA?style=flat-square" alt="Current Role"/>
+      </td>
+      <td width="640" valign="top">
+        <strong>AI Efficiency Program Team</strong><br/>
+        <sub>AI Engineering &amp; Developer Tooling</sub>
+        <br/><br/>
+        • Agent Architecture &amp; Harness Engineering<br/>
+        • GitHub Copilot Enterprise Administration &amp; Rollout<br/>
+        • MCP Development &amp; AI Tooling
+      </td>
+    </tr>
+    <tr>
+      <td width="200" valign="top">
+        <strong>2021.12 – 2024.12</strong><br/>
+        <sub>3 years</sub>
+      </td>
+      <td width="640" valign="top">
+        <strong>Full Stack Engineer · WebOIS</strong><br/>
+        <sub>Medical Software Development</sub>
+        <br/><br/>
+        • <code>C#</code> / <code>ASP.NET Core</code> / <code>ABP Framework</code><br/>
+        • <code>Angular</code> / <code>TypeScript</code><br/>
+        • <code>HL7</code> / <code>DICOM</code> Medical Protocol Integration
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
+<a id="education"></a>
+
 ## 🎓 Education
 
-| Degree | University | Period | Result |
-| --- | --- | --- | --- |
-| 🎓 MSc Advanced Computer Science | University of Liverpool | 2020–2021 | Merit |
-| 🎓 BSc Computing Science | Staffordshire University | 2017–2020 | Upper Second |
+<table>
+  <tbody>
+    <tr>
+      <td width="90" align="center" valign="middle">
+        <a href="https://www.liverpool.ac.uk/">
+          <img src="assets/university-of-liverpool.svg" height="68" alt="University of Liverpool Coat of Arms"/>
+        </a>
+      </td>
+      <td width="590" valign="middle">
+        <strong><a href="https://www.liverpool.ac.uk/">University of Liverpool</a></strong><br/>
+        MSc Advanced Computer Science<br/>
+        <sub>2020 – 2021 &nbsp;·&nbsp; United Kingdom</sub>
+      </td>
+      <td width="160" align="center" valign="middle">
+        <img src="https://img.shields.io/badge/Result-Merit-667EEA?style=flat-square" alt="Merit"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="90" align="center" valign="middle">
+        <a href="https://www.staffs.ac.uk/">
+          <img src="assets/staffordshire-university.png" width="54" alt="Staffordshire University Emblem"/>
+        </a>
+      </td>
+      <td width="590" valign="middle">
+        <strong><a href="https://www.staffs.ac.uk/">Staffordshire University</a></strong><br/>
+        BSc Computing Science<br/>
+        <sub>2017 – 2020 &nbsp;·&nbsp; United Kingdom</sub>
+      </td>
+      <td width="160" align="center" valign="middle">
+        <img src="https://img.shields.io/badge/Honours-Upper_Second-764BA2?style=flat-square" alt="Upper Second"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -156,19 +220,38 @@ An experimental Windows browser agent for retrieving public medical-device regis
 
 ## 📝 Recent Blog Posts
 
-I write in Chinese about agent architecture, harness engineering, evaluation, and practical implementation.
+I write in Chinese in **[tech-blog](https://github.com/TIMPICKLE/tech-blog)** about agent architecture, harness engineering, dynamic workflows, memory, knowledge graphs, and practical implementation (alongside a 380-post CSDN archive).
 
-| Published | Article |
-| --- | --- |
-| 2026-09-04 | [Agent 的未来属于 Harness，而不只是更强的模型](https://timpickle.blog.csdn.net/article/details/164369841) |
-| 2026-08-12 | [AI 智能体评测解密：如何为 Agent 构建可靠、可演进的评测体系](https://timpickle.blog.csdn.net/article/details/163698527) |
-| 2026-07-23 | [从 Anthropic 的 harness 文章回看 Pi：它真正缺的是什么，真正强的又是什么](https://timpickle.blog.csdn.net/article/details/163139729) |
-| 2026-07-13 | [流程是地板，不是天花板--从 Harness 工程看企业内部项目的架构选择](https://timpickle.blog.csdn.net/article/details/162850123) |
-| 2026-06-29 | [从 Claude Code 放弃 RAG 说起：实际项目中如何合理创建知识库](https://timpickle.blog.csdn.net/article/details/162427851) |
+| Published | Article | Type |
+| --- | --- | --- |
+| 2026-12-24 | [从 WebMCP 到跨 Agent 协作：如何让任务跨会话继续执行？](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-24-webmcp-agent-collaboration-with-dots.md) | `Study & Notes` |
+| 2026-12-22 | [给 Agent 建个人知识库怎么选？从 Obsidian 文档图谱到 Claude 实体关系图谱的逻辑与场景拆解](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-agent-personal-knowledge-base-obsidian-vs-claude-kg.md) | `Original` |
+| 2026-12-22 | [用 Claude 构建知识图谱：从非结构化文本到多跳图谱问答](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-knowledge-graph-construction.md) | `Study & Notes` |
+| 2026-12-22 | [基于向量嵌入的工具搜索：让 Claude 扩展到数千个工具](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-tool-search-with-embeddings.md) | `Study & Notes` |
+| 2026-12-16 | [用动态工作流规模化编排 Subagent](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrate-subagents-with-dynamic-workflows.md) | `Study & Notes` |
+| 2026-12-16 | [编排器模式：大模型做规划，小模型做执行](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrator-pattern-plan-big-execute-small.md) | `Study & Notes` |
+| 2026-12-06 | [从一块橄榄球战术板聊起：什么时候用 Loop Agent，什么时候老老实实写流程？](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md) | `Original` |
+
+<details>
+<summary>Earlier posts · November 2026 &amp; Harness highlights</summary>
+
+| Published | Article | Type |
+| --- | --- | --- |
+| 2026-11-25 | [Agent 记忆的构成要素（The components of agent memory）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-agent-memory-components.md) | `Study & Notes` |
+| 2026-11-25 | [用动态工作流实现 Agent “做梦”机制（Dreaming with a dynamic workflow）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-dreaming-with-dynamic-workflow.md) | `Study & Notes` |
+| 2026-11-25 | [用动态工作流构建知识 Wiki（Knowledge wiki with a dynamic workflow）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-knowledge-wiki-with-dynamic-workflow.md) | `Study & Notes` |
+| 2026-09-04 | [Agent 的未来属于 Harness，而不只是更强的模型](https://timpickle.blog.csdn.net/article/details/164369841) | `CSDN Archive` |
+| 2026-08-12 | [AI 智能体评测解密：如何为 Agent 构建可靠、可演进的评测体系](https://timpickle.blog.csdn.net/article/details/163698527) | `CSDN Archive` |
+
+</details>
+
+<br/>
 
 <div align="center">
 
-[![CSDN Blog](https://img.shields.io/badge/CSDN_Blog-Read_More-FC5531?style=for-the-badge)](https://blog.csdn.net/dongnihao)
+[![Tech Blog](https://img.shields.io/badge/Tech_Blog-Browse_All_390%2B_Posts-667EEA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TIMPICKLE/tech-blog)
+&nbsp;
+[![CSDN Blog](https://img.shields.io/badge/CSDN-Archive-FC5531?style=for-the-badge)](https://blog.csdn.net/dongnihao)
 
 </div>
 
