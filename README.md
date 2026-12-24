@@ -144,7 +144,7 @@ An independent American football tactical workspace for play design, 3D WebGL re
   <tbody>
     <tr>
       <td width="200" valign="top">
-        <strong>2024.12 – Present</strong><br/><br/>
+        <strong>2024.12 – Present</strong><br/>
         <img src="https://img.shields.io/badge/Current_Role-667EEA?style=flat-square" alt="Current Role"/>
       </td>
       <td width="640" valign="top">
@@ -199,7 +199,7 @@ An independent American football tactical workspace for play design, 3D WebGL re
     <tr>
       <td width="90" align="center" valign="middle">
         <a href="https://www.staffs.ac.uk/">
-          <img src="assets/staffordshire-university.png" width="54" alt="Staffordshire University Emblem"/>
+          <img src="assets/staffordshire-university.svg" width="54" alt="Staffordshire University Emblem"/>
         </a>
       </td>
       <td width="590" valign="middle">
@@ -223,25 +223,25 @@ An independent American football tactical workspace for play design, 3D WebGL re
 I write in Chinese in **[tech-blog](https://github.com/TIMPICKLE/tech-blog)** about agent architecture, harness engineering, dynamic workflows, memory, knowledge graphs, and practical implementation (alongside a 380-post CSDN archive).
 
 | Published | Article | Type |
-| --- | --- | --- |
-| 2026-12-24 | [从 WebMCP 到跨 Agent 协作：如何让任务跨会话继续执行？](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-24-webmcp-agent-collaboration-with-dots.md) | `Study & Notes` |
-| 2026-12-22 | [给 Agent 建个人知识库怎么选？从 Obsidian 文档图谱到 Claude 实体关系图谱的逻辑与场景拆解](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-agent-personal-knowledge-base-obsidian-vs-claude-kg.md) | `Original` |
-| 2026-12-22 | [用 Claude 构建知识图谱：从非结构化文本到多跳图谱问答](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-knowledge-graph-construction.md) | `Study & Notes` |
-| 2026-12-22 | [基于向量嵌入的工具搜索：让 Claude 扩展到数千个工具](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-tool-search-with-embeddings.md) | `Study & Notes` |
-| 2026-12-16 | [用动态工作流规模化编排 Subagent](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrate-subagents-with-dynamic-workflows.md) | `Study & Notes` |
-| 2026-12-16 | [编排器模式：大模型做规划，小模型做执行](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrator-pattern-plan-big-execute-small.md) | `Study & Notes` |
-| 2026-12-06 | [从一块橄榄球战术板聊起：什么时候用 Loop Agent，什么时候老老实实写流程？](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md) | `Original` |
+| --- | --- | :---: |
+| 2026&#8209;12&#8209;24 | [从 WebMCP 到跨 Agent 协作：如何让任务跨会话继续执行？](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-24-webmcp-agent-collaboration-with-dots.md) | `Notes` |
+| 2026&#8209;12&#8209;22 | [给 Agent 建个人知识库怎么选？从 Obsidian 文档图谱到 Claude 实体关系图谱的逻辑与场景拆解](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-agent-personal-knowledge-base-obsidian-vs-claude-kg.md) | `Original` |
+| 2026&#8209;12&#8209;22 | [用 Claude 构建知识图谱：从非结构化文本到多跳图谱问答](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-knowledge-graph-construction.md) | `Notes` |
+| 2026&#8209;12&#8209;22 | [基于向量嵌入的工具搜索：让 Claude 扩展到数千个工具](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-tool-search-with-embeddings.md) | `Notes` |
+| 2026&#8209;12&#8209;16 | [用动态工作流规模化编排 Subagent](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrate-subagents-with-dynamic-workflows.md) | `Notes` |
+| 2026&#8209;12&#8209;16 | [编排器模式：大模型做规划，小模型做执行](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrator-pattern-plan-big-execute-small.md) | `Notes` |
+| 2026&#8209;12&#8209;06 | [从一块橄榄球战术板聊起：什么时候用 Loop Agent，什么时候老老实实写流程？](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md) | `Original` |
 
 <details>
 <summary>Earlier posts · November 2026 &amp; Harness highlights</summary>
 
 | Published | Article | Type |
-| --- | --- | --- |
-| 2026-11-25 | [Agent 记忆的构成要素（The components of agent memory）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-agent-memory-components.md) | `Study & Notes` |
-| 2026-11-25 | [用动态工作流实现 Agent “做梦”机制（Dreaming with a dynamic workflow）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-dreaming-with-dynamic-workflow.md) | `Study & Notes` |
-| 2026-11-25 | [用动态工作流构建知识 Wiki（Knowledge wiki with a dynamic workflow）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-knowledge-wiki-with-dynamic-workflow.md) | `Study & Notes` |
-| 2026-09-04 | [Agent 的未来属于 Harness，而不只是更强的模型](https://timpickle.blog.csdn.net/article/details/164369841) | `CSDN Archive` |
-| 2026-08-12 | [AI 智能体评测解密：如何为 Agent 构建可靠、可演进的评测体系](https://timpickle.blog.csdn.net/article/details/163698527) | `CSDN Archive` |
+| --- | --- | :---: |
+| 2026&#8209;11&#8209;25 | [Agent 记忆的构成要素（The components of agent memory）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-agent-memory-components.md) | `Notes` |
+| 2026&#8209;11&#8209;25 | [用动态工作流实现 Agent “做梦”机制（Dreaming with a dynamic workflow）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-dreaming-with-dynamic-workflow.md) | `Notes` |
+| 2026&#8209;11&#8209;25 | [用动态工作流构建知识 Wiki（Knowledge wiki with a dynamic workflow）](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-knowledge-wiki-with-dynamic-workflow.md) | `Notes` |
+| 2026&#8209;09&#8209;04 | [Agent 的未来属于 Harness，而不只是更强的模型](https://timpickle.blog.csdn.net/article/details/164369841) | `CSDN` |
+| 2026&#8209;08&#8209;12 | [AI 智能体评测解密：如何为 Agent 构建可靠、可演进的评测体系](https://timpickle.blog.csdn.net/article/details/163698527) | `CSDN` |
 
 </details>
 
