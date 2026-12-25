@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="Nihao Dong — AI 工程师 · 上海">
+  <title>Nihao Dong — AI 工程师 · 上海</title>
+  <!-- Universal obsidian Swiss editorial masthead (high contrast on both Light & Dark GitHub) -->
+  <rect x="0.5" y="0.5" width="839" height="175" rx="6" fill="#111318" stroke="#2B313C" stroke-width="1"/>
+  <!-- Top accent bar inside frame -->
+  <rect x="28" y="22" width="784" height="2" fill="#2B313C"/>
+  <rect x="28" y="22" width="48" height="2.5" fill="#E63946"/>
+
+  <!-- Top metadata row -->
+  <text x="28" y="47" fill="#E63946" font-size="12" font-weight="700" letter-spacing="1.4" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">AI 工程师</text>
+  <text x="810" y="47" text-anchor="end" fill="#94A3B8" font-size="12" font-weight="500" letter-spacing="1.2" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">中国 · 上海</text>
+
+  <!-- Primary display title -->
+  <text x="28" y="98" fill="#F8FAFC" font-size="42" font-weight="800" letter-spacing="-1.0" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">NIHAO DONG</text>
+  <text x="328" y="98" fill="#64748B" font-size="21" font-weight="400" letter-spacing="0.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">/ TIMPICKLE</text>
+
+  <!-- Mid hairline divider -->
+  <line x1="28" y1="118" x2="812" y2="118" stroke="#232833" stroke-width="1"/>
+
+  <!-- Subtitle & role columns -->
+  <text x="28" y="140" fill="#E2E8F0" font-size="13.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">Agent Harness · DevOps 自动化 · 全栈 AI 工程</text>
+  <text x="28" y="159" fill="#94A3B8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">联影医疗（United Imaging） · AI Efficiency Program Team</text>
+
+  <text x="810" y="140" text-anchor="end" fill="#94A3B8" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">github.com/TIMPICKLE</text>
+  <text x="810" y="159" text-anchor="end" fill="#F87171" font-size="12" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">tech-blog · 390+ 篇技术文章</text>
+</svg>

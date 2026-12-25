@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-zh-masthead-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-zh-masthead-light.svg" />
-  <img src="assets/swiss-zh-masthead-light.svg" width="100%" alt="Nihao Dong — AI 工程师，Agent Harness 与 DevOps 自动化" />
-</picture>
+<img src="assets/swiss-masthead-zh.svg" width="100%" alt="Nihao Dong — AI 工程师，Agent Harness 与 DevOps 自动化" />
 
 <br/>
 
@@ -29,11 +25,9 @@
 
 <a id="selected-work"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-zh-sec-01-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-zh-sec-01-light.svg" />
-  <img src="assets/swiss-zh-sec-01-light.svg" width="100%" alt="01 精选项目" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-01.svg" height="19" align="absmiddle" alt="01" /> &nbsp;精选项目 &nbsp;<sub>· SELECTED WORK · 04</sub></h3>
 
 <table>
   <tbody>
@@ -102,11 +96,9 @@
 
 <a id="experience"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-zh-sec-02-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-zh-sec-02-light.svg" />
-  <img src="assets/swiss-zh-sec-02-light.svg" width="100%" alt="02 工作经历" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-02.svg" height="19" align="absmiddle" alt="02" /> &nbsp;工作经历 &nbsp;<sub>· 联影医疗 · 2021 – 至今</sub></h3>
 
 <table>
   <tbody>
@@ -150,11 +142,9 @@
 
 <a id="education"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-zh-sec-03-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-zh-sec-03-light.svg" />
-  <img src="assets/swiss-zh-sec-03-light.svg" width="100%" alt="03 教育背景" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-03.svg" height="19" align="absmiddle" alt="03" /> &nbsp;教育背景 &nbsp;<sub>· 英国 · 2017 – 2021</sub></h3>
 
 <table>
   <tbody>
@@ -197,11 +187,9 @@
 
 <a id="writing"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-zh-sec-04-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-zh-sec-04-light.svg" />
-  <img src="assets/swiss-zh-sec-04-light.svg" width="100%" alt="04 技术博客" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-04.svg" height="19" align="absmiddle" alt="04" /> &nbsp;技术博客 &nbsp;<sub>· TECH-BLOG · 390+ 篇</sub></h3>
 
 在 **[TIMPICKLE/tech-blog](https://github.com/TIMPICKLE/tech-blog)** 持续记录 Agent 架构、Harness 工程、动态工作流、记忆系统、知识图谱与一线工程复盘（同时完整归档了 380 篇 CSDN 历史文章）。
 
@@ -300,11 +288,9 @@
 
 <a id="stack"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-zh-sec-05-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-zh-sec-05-light.svg" />
-  <img src="assets/swiss-zh-sec-05-light.svg" width="100%" alt="05 技术栈与生活" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-05.svg" height="19" align="absmiddle" alt="05" /> &nbsp;技术栈与生活 &nbsp;<sub>· 工程技术 · 代码之外</sub></h3>
 
 <table>
   <tbody>
@@ -329,8 +315,6 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-zh-footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-zh-footer-light.svg" />
-  <img src="assets/swiss-zh-footer-light.svg" width="100%" alt="Nihao Dong — 上海" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<sub>NIHAO DONG · TIMPICKLE · 上海 &nbsp;—&nbsp; 可验证 AGENT · PLAYBOOK STUDIO · STINGERS</sub>

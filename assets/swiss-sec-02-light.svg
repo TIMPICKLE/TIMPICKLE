@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="36" viewBox="0 0 840 36" role="img" aria-label="02 Experience">
-  <rect x="0" y="0" width="840" height="1" fill="#D0D7DE"/>
-  <rect x="0" y="0" width="28" height="2.5" fill="#D62828"/>
-  <text x="0" y="25" fill="#D62828" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">02</text>
-  <text x="32" y="25" fill="#111111" font-size="14" font-weight="800" letter-spacing="1.6" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">EXPERIENCE</text>
-  <text x="840" y="25" text-anchor="end" fill="#57606A" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">UNITED IMAGING MEDICAL TECHNOLOGY · 2021 – PRESENT</text>
-</svg>

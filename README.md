@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-masthead-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-masthead-light.svg" />
-  <img src="assets/swiss-masthead-light.svg" width="100%" alt="Nihao Dong — AI Engineer, Agent Harnesses, DevOps Automation" />
-</picture>
+<img src="assets/swiss-masthead-en.svg" width="100%" alt="Nihao Dong — AI Engineer, Agent Harnesses, DevOps Automation" />
 
 <br/>
 
@@ -29,11 +25,9 @@ I began in full-stack clinical software development on **WebOIS** (`C#` / `.NET`
 
 <a id="selected-work"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-01-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-01-light.svg" />
-  <img src="assets/swiss-sec-01-light.svg" width="100%" alt="01 Selected Work" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-01.svg" height="19" align="absmiddle" alt="01" /> &nbsp;SELECTED WORK &nbsp;<sub>· 04 PROJECTS</sub></h3>
 
 <table>
   <tbody>
@@ -102,11 +96,9 @@ I began in full-stack clinical software development on **WebOIS** (`C#` / `.NET`
 
 <a id="experience"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-02-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-02-light.svg" />
-  <img src="assets/swiss-sec-02-light.svg" width="100%" alt="02 Experience" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-02.svg" height="19" align="absmiddle" alt="02" /> &nbsp;EXPERIENCE &nbsp;<sub>· UNITED IMAGING MEDICAL TECHNOLOGY · 2021 – PRESENT</sub></h3>
 
 <table>
   <tbody>
@@ -150,11 +142,9 @@ I began in full-stack clinical software development on **WebOIS** (`C#` / `.NET`
 
 <a id="education"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-03-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-03-light.svg" />
-  <img src="assets/swiss-sec-03-light.svg" width="100%" alt="03 Education" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-03.svg" height="19" align="absmiddle" alt="03" /> &nbsp;EDUCATION &nbsp;<sub>· UNITED KINGDOM · 2017 – 2021</sub></h3>
 
 <table>
   <tbody>
@@ -197,11 +187,9 @@ I began in full-stack clinical software development on **WebOIS** (`C#` / `.NET`
 
 <a id="writing"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-04-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-04-light.svg" />
-  <img src="assets/swiss-sec-04-light.svg" width="100%" alt="04 Writing" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-04.svg" height="19" align="absmiddle" alt="04" /> &nbsp;WRITING &nbsp;<sub>· TECH-BLOG · 390+ POSTS</sub></h3>
 
 I write in Chinese in **[TIMPICKLE/tech-blog](https://github.com/TIMPICKLE/tech-blog)** on agent architecture, harness engineering, dynamic workflows, memory, knowledge graphs, and production engineering notes (alongside 380 archived CSDN posts).
 
@@ -300,11 +288,9 @@ I write in Chinese in **[TIMPICKLE/tech-blog](https://github.com/TIMPICKLE/tech-
 
 <a id="stack"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-05-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-05-light.svg" />
-  <img src="assets/swiss-sec-05-light.svg" width="100%" alt="05 Stack and Beyond" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<h3><img src="assets/swiss-num-05.svg" height="19" align="absmiddle" alt="05" /> &nbsp;STACK &amp; BEYOND &nbsp;<sub>· ENGINEERING · LIFE</sub></h3>
 
 <table>
   <tbody>
@@ -329,8 +315,6 @@ I write in Chinese in **[TIMPICKLE/tech-blog](https://github.com/TIMPICKLE/tech-
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-footer-light.svg" />
-  <img src="assets/swiss-footer-light.svg" width="100%" alt="Nihao Dong — Shanghai" />
-</picture>
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
+
+<sub>NIHAO DONG · TIMPICKLE · SHANGHAI &nbsp;—&nbsp; VERIFIABLE AGENTS · PLAYBOOK STUDIO · STINGERS</sub>
