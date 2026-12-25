@@ -1,6 +1,16 @@
-<img src="assets/swiss-masthead-zh.svg" width="100%" alt="Nihao Dong — AI 工程师，Agent Harness 与 DevOps 自动化" />
+<img src="assets/swiss-top-rule.svg" width="100%" alt="" />
 
-<br/>
+<p>
+  <img src="assets/swiss-tag-zh.svg" height="16" align="absmiddle" alt="AI 工程师" />
+  &nbsp;<sub>中国 · 上海 &nbsp;·&nbsp; <code>/ TIMPICKLE</code></sub>
+</p>
+
+<h1>NIHAO DONG</h1>
+
+<p>
+  <strong>Agent Harness · DevOps 自动化 · 全栈 AI 工程</strong><br/>
+  <sub>联影医疗（United Imaging） · AI Efficiency Program Team &nbsp;·&nbsp; <a href="https://github.com/TIMPICKLE/tech-blog">tech-blog · 390+ 篇技术文章 ↗</a></sub>
+</p>
 
 <div align="right">
 <sub>
@@ -14,6 +24,8 @@
 <a href="https://blog.csdn.net/dongnihao">CSDN 归档 ↗</a>
 </sub>
 </div>
+
+<img src="assets/swiss-rule.svg" width="100%" alt="" />
 
 <br/>
 
