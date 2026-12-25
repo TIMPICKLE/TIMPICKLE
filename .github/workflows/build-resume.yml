@@ -1,0 +1,54 @@
+name: Build Chinese PDF Resume
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/resume/resume.zh-CN.html"
+      - ".github/workflows/build-resume.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install CJK fonts and poppler-utils
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk poppler-utils
+          fc-cache -fv
+
+      - name: Render 2-page A4 PDF with headless Chrome
+        run: |
+          google-chrome \
+            --headless=new \
+            --disable-gpu \
+            --no-sandbox \
+            --no-pdf-header-footer \
+            --print-to-pdf="董倪豪-中文简历.pdf" \
+            "file://${GITHUB_WORKSPACE}/assets/resume/resume.zh-CN.html"
+          ls -lh "董倪豪-中文简历.pdf"
+          head -c 8 "董倪豪-中文简历.pdf" | od -An -tx1
+          pdfinfo "董倪豪-中文简历.pdf"
+          PAGES=$(pdfinfo "董倪豪-中文简历.pdf" | awk '/^Pages:/ {print $2}')
+          echo "PDF page count: ${PAGES}"
+          test "${PAGES}" -eq 2
+
+      - name: Commit and push updated PDF to repo root
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "董倪豪-中文简历.pdf"
+          if git diff --cached --quiet; then
+            echo "No changes to PDF."
+          else
+            git commit -m "docs: build Chinese A4 PDF resume [skip ci]"
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>董倪豪 - 中文简历</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 210mm;
+      background: #ffffff;
+      color: #16181d;
+      font-family: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm 15mm 11.5mm 15mm;
+      background: #ffffff;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", "DejaVu Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    a {
+      color: #16181d;
+      text-decoration: none;
+    }
+
+    a.accent-link {
+      color: #1e4b9e;
+      text-decoration: none;
+      border-bottom: 0.5px solid rgba(30, 75, 158, 0.35);
+    }
+
+    /* Swiss Top Heavy Rule */
+    .top-rule {
+      height: 3.5px;
+      width: 100%;
+      background: #16181d;
+      position: relative;
+      margin-bottom: 11px;
+    }
+    .top-rule::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 48px;
+      height: 3.5px;
+      background: #d62828;
+    }
+
+    /* Masthead */
+    .masthead {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 14px;
+      align-items: end;
+      padding-bottom: 11px;
+      border-bottom: 1px solid #d4d8df;
+      margin-bottom: 12px;
+    }
+
+    .eyebrow {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #d62828;
+      letter-spacing: 1.4px;
+      margin-bottom: 4px;
+    }
+
+    .name-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      line-height: 1.1;
+    }
+
+    .name-zh {
+      font-size: 23pt;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #111111;
+    }
+
+    .name-en {
+      font-size: 11pt;
+      font-weight: 500;
+      color: #64707d;
+      letter-spacing: 0.4px;
+    }
+
+    .headline {
+      font-size: 9.2pt;
+      color: #363d47;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    .contact-list {
+      text-align: right;
+      font-size: 8.4pt;
+      line-height: 1.72;
+      color: #363d47;
+    }
+
+    .contact-list .label {
+      color: #7a838f;
+      margin-right: 4px;
+    }
+
+    /* Section Header */
+    .sec {
+      margin-bottom: 10px;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid #d4d8df;
+      padding-top: 5px;
+      margin-bottom: 6.5px;
+      position: relative;
+    }
+
+    .sec-head::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: -1px;
+      width: 24px;
+      height: 2.5px;
+      background: #d62828;
+    }
+
+    .sec-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 15px;
+      border-radius: 2px;
+      background: #d62828;
+      color: #ffffff;
+      font-size: 7.8pt;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .sec-title {
+      font-size: 10.5pt;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: #111111;
+    }
+
+    .sec-meta {
+      font-size: 7.8pt;
+      color: #6b7280;
+      letter-spacing: 0.4px;
+    }
+
+    /* Summary Grid */
+    .summary-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+      font-size: 8.6pt;
+      line-height: 1.56;
+      color: #272d35;
+    }
+
+    .summary-list li {
+      position: relative;
+      padding-left: 11px;
+    }
+
+    .summary-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6.5px;
+      width: 4px;
+      height: 4px;
+      background: #d62828;
+    }
+
+    /* Swiss 2-Column Grid for Experience & Projects */
+    .row-grid {
+      display: grid;
+      grid-template-columns: 37mm 1fr;
+      gap: 5mm;
+      padding: 8px 0;
+      border-bottom: 1px dotted #d8dde4;
+    }
+
+    .row-grid:first-of-type {
+      padding-top: 2px;
+    }
+
+    .row-grid:last-of-type {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .col-left {
+      font-size: 8.2pt;
+      line-height: 1.5;
+      color: #4b5563;
+    }
+
+    .col-left .period {
+      font-weight: 700;
+      color: #111111;
+      font-size: 8.5pt;
+    }
+
+    .col-left .badge-now {
+      display: inline-block;
+      margin-top: 3px;
+      padding: 1px 6px;
+      font-size: 7.2pt;
+      font-weight: 700;
+      color: #d62828;
+      border: 1px solid rgba(214, 40, 40, 0.45);
+      border-radius: 2px;
+    }
+
+    .col-left .org {
+      margin-top: 5px;
+      color: #5c6672;
+      font-size: 8pt;
+    }
+
+    .col-right .role-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #111111;
+      line-height: 1.3;
+    }
+
+    .col-right .role-sub {
+      font-size: 8pt;
+      color: #6b7280;
+      margin-top: 2px;
+      margin-bottom: 6px;
+    }
+
+    .bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3.5px;
+      font-size: 8.35pt;
+      line-height: 1.48;
+      color: #272d35;
+    }
+
+    .bullets li {
+      position: relative;
+      padding-left: 10px;
+    }
+
+    .bullets li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #d62828;
+      font-weight: 700;
+    }
+
+    .kw {
+      font-family: "JetBrains Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+      font-size: 7.7pt;
+      background: #f3f5f8;
+      border: 0.5px solid #e1e5ec;
+      padding: 0.5px 4px;
+      border-radius: 2.5px;
+      color: #1f2937;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8mm;
+    }
+
+    .edu-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      border: 1px solid #e2e6ec;
+      border-radius: 4px;
+      background: #fafbfc;
+    }
+
+    .edu-crest {
+      width: 34px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .edu-crest img {
+      max-width: 34px;
+      max-height: 40px;
+      object-fit: contain;
+    }
+
+    .edu-info {
+      flex: 1;
+      min-width: 0;
+      line-height: 1.42;
+    }
+
+    .edu-school {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .edu-deg {
+      font-size: 8pt;
+      color: #374151;
+    }
+
+    .edu-meta {
+      font-size: 7.6pt;
+      color: #6b7280;
+      margin-top: 1px;
+    }
+
+    .edu-grade {
+      font-weight: 700;
+      color: #d62828;
+    }
+
+    /* Page 2 Running Header */
+    .p2-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-top: 2.5px solid #16181d;
+      border-bottom: 1px solid #d4d8df;
+      padding: 5px 0;
+      margin-bottom: 9px;
+      position: relative;
+    }
+    .p2-header::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: -2.5px;
+      width: 32px;
+      height: 2.5px;
+      background: #d62828;
+    }
+    .p2-header .left {
+      font-size: 9pt;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #111111;
+    }
+    .p2-header .right {
+      font-size: 7.8pt;
+      color: #6b7280;
+    }
+
+    /* Project Cards (Swiss Grid) */
+    .proj-block {
+      display: grid;
+      grid-template-columns: 40mm 1fr;
+      gap: 5mm;
+      padding: 5.5px 0;
+      border-bottom: 1px dotted #d8dde4;
+    }
+    .proj-block:first-of-type {
+      padding-top: 2px;
+    }
+    .proj-block:last-of-type {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+    .proj-name {
+      font-size: 9.4pt;
+      font-weight: 800;
+      color: #111111;
+      line-height: 1.3;
+    }
+    .proj-tag {
+      font-size: 7.6pt;
+      color: #d62828;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .proj-links {
+      margin-top: 5px;
+      font-size: 7.5pt;
+      line-height: 1.55;
+      color: #5c6672;
+    }
+    .proj-summary {
+      font-size: 8.2pt;
+      color: #374151;
+      line-height: 1.45;
+      margin-bottom: 3.5px;
+    }
+
+    /* Stack Matrix */
+    .stack-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.1pt;
+    }
+    .stack-table td {
+      padding: 4px 8px;
+      border-top: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      vertical-align: top;
+      line-height: 1.48;
+    }
+    .stack-table td.cat {
+      width: 34mm;
+      font-weight: 700;
+      color: #111111;
+      background: #f8f9fb;
+      border-right: 1px solid #e5e7eb;
+    }
+
+    /* Writing Table */
+    .blog-list {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.2pt;
+    }
+    .blog-list td {
+      padding: 3px 4px;
+      border-bottom: 1px dotted #e2e6ec;
+      line-height: 1.42;
+    }
+    .blog-list tr:last-child td {
+      border-bottom: none;
+    }
+    .blog-date {
+      width: 22mm;
+      color: #6b7280;
+      font-size: 7.7pt;
+      white-space: nowrap;
+    }
+    .blog-tag {
+      width: 14mm;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .blog-pill {
+      display: inline-block;
+      font-size: 7pt;
+      padding: 0.5px 5px;
+      border-radius: 2px;
+      background: #f3f5f8;
+      color: #374151;
+      border: 0.5px solid #dce1e8;
+    }
+    .blog-pill.orig {
+      background: #fef2f2;
+      color: #b91c1c;
+      border-color: #fecaca;
+      font-weight: 600;
+    }
+
+    /* Beyond Code Strip */
+    .beyond {
+      font-size: 8pt;
+      color: #4b5563;
+      padding: 6px 9px;
+      background: #f8f9fb;
+      border-left: 2.5px solid #d62828;
+      margin-top: 6px;
+    }
+
+    /* Page Footer */
+    .page-footer {
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1px solid #d4d8df;
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.5pt;
+      color: #7a838f;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================= PAGE 1 ============================= -->
+  <section class="page">
+    <div class="top-rule"></div>
+
+    <!-- Masthead -->
+    <header class="masthead">
+      <div>
+        <div class="eyebrow">AI 工程师 · AGENT 工程化与全栈研发</div>
+        <div class="name-row">
+          <span class="name-zh">董倪豪</span>
+          <span class="name-en mono">Nihao Dong / TIMPICKLE</span>
+        </div>
+        <div class="headline">5 年软件与 AI 工程经验 · 中国·上海 · 意向岗位：AI Agent 工程师 / AI 应用研发工程师</div>
+      </div>
+      <div class="contact-list mono">
+        <div><span class="label">手机/微信</span>189-1288-1088</div>
+        <div><span class="label">邮箱</span><a href="mailto:NIHAODONG1621@gmail.com">NIHAODONG1621@gmail.com</a></div>
+        <div><span class="label">GitHub</span><a class="accent-link" href="https://github.com/TIMPICKLE">github.com/TIMPICKLE</a></div>
+        <div><span class="label">博客</span><a class="accent-link" href="https://github.com/TIMPICKLE/tech-blog">TIMPICKLE/tech-blog (390+篇)</a></div>
+      </div>
+    </header>
+
+    <!-- 01 Summary -->
+    <div class="sec">
+      <div class="sec-head">
+        <div class="sec-title-wrap">
+          <span class="sec-num mono">01</span>
+          <span class="sec-title">核心优势与工程定位</span>
+        </div>
+        <div class="sec-meta mono">PROFILE SUMMARY</div>
+      </div>
+      <ul class="summary-list">
+        <li><strong>医疗全栈背景向企业级 AI 工程演进</strong>：具备 3 年大型医疗临床软件（WebOIS）全栈架构与三甲医院高可靠生产交付经验，以及 2 年企业级 AI 研发提效与 Agent 系统工程化落地经验，能够打通从底层平台到业务交付的完整闭环。</li>
+        <li><strong>深耕 Agent Harness（工程底盘）</strong>：专注模型之外的确定性工程设施——将工作流控制与模型推理分离，围绕上下文管理、长短期记忆、工具权限边界、失败契约与客观可验证交付构建生产级多 Agent 协作系统。</li>
+        <li><strong>平台治理与端到端产品力兼具</strong>：既主导企业内 Copilot / Codex / Claude Code 工具治理教学、New API 网关二次开发与 Azure DevOps × 飞书主动式 Agent Team 建设，也独立打造高完成度 WebGL 3D + 双引擎 AI 开源产品（Playbook Studio）并持续沉淀 390+ 篇技术深度文章。</li>
+      </ul>
+    </div>
+
+    <!-- 02 Work Experience -->
+    <div class="sec">
+      <div class="sec-head">
+        <div class="sec-title-wrap">
+          <span class="sec-num mono">02</span>
+          <span class="sec-title">工作经历</span>
+        </div>
+        <div class="sec-meta">联影医疗（United Imaging Medical Technology） · 2021.12 – 至今</div>
+      </div>
+
+      <!-- Role 1 -->
+      <div class="row-grid">
+        <div class="col-left">
+          <div class="period mono">2024.12 — 至今</div>
+          <span class="badge-now">在职 · 上海</span>
+          <div class="org">联影医疗<br/>AI Efficiency<br/>Program Team</div>
+        </div>
+        <div class="col-right">
+          <div class="role-title">AI 工程师 · AI Efficiency Program Team（AI 效能提升项目组）</div>
+          <div class="role-sub">企业级 AI 研发平台 · Agent Harness 工程 · 研发效能治理</div>
+          <ul class="bullets">
+            <li><strong>AI 编码工具企业级治理、教学与使用数据分析</strong>：负责企业内部 <span class="kw">GitHub Copilot</span>、<span class="kw">Codex</span>、<span class="kw">Claude Code</span> 等 AI 研发工具的推广管理、使用规范制定与研发团队赋能教学；协助企业建立内部使用数据分析体系，追踪采纳率与使用模式，为工具分层选型与推广策略提供量化依据。</li>
+            <li><strong>内部大模型网关二次开发（<span class="kw">New API</span>）</strong>：针对企业多团队模型接入诉求，基于 <span class="kw">New API</span> 进行二次开发，实现模型参数的动态热更新与统一路由管理，降低多模型切换与运维成本，保障内部 AI 应用稳定调用。</li>
+            <li><strong>Azure DevOps × 飞书主动驱动式多 Agent 协作平台</strong>：围绕企业内部代码平台 <span class="kw">Azure DevOps</span> 推进 AI 研发提效，引入受控 Code Agent 并深度打通<span class="kw">飞书（Feishu）</span>协作链路；落地<strong>多 Agent 分工协作</strong>、<strong>长短期记忆持久化存储</strong>以及<strong>基于工作项的主动驱动式 Agent Team</strong>，覆盖需求规划、代码修改、本地验证与 PR 审阅交付，同时沉淀可复用 <span class="kw">MCP</span> 工具与 Agent Harness 工程底盘。</li>
+            <li><strong>美国 FDA 法规信息监测 Agent</strong>：基于飞书机器人研发美国国家药检局（<span class="kw">FDA</span>）信息监测 Agent，自动化采集、解析并推送海外药械监管公告与行业动态，显著提升团队法规情报响应速度。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Role 2 -->
+      <div class="row-grid">
+        <div class="col-left">
+          <div class="period mono">2021.12 — 2024.12</div>
+          <div class="org">3 年 · 上海<br/>联影医疗<br/>WebOIS 研发团队</div>
+        </div>
+        <div class="col-right">
+          <div class="role-title">全栈开发工程师 · WebOIS（Web 肿瘤信息系统）</div>
+          <div class="role-sub">临床肿瘤放疗信息系统 · C# / .NET / Angular 全栈架构</div>
+          <ul class="bullets">
+            <li><strong>核心临床业务模块主力研发</strong>：负责 Web 肿瘤信息系统（<span class="kw">WebOIS</span>）三大核心模块的设计与持续演进——<strong>人员信息管理模块</strong>（医护角色、排班与权限组织架构）、<strong>报告模板模块</strong>（临床结构化报告配置与动态渲染导出）以及<strong>移动端消息通讯模块</strong>（跨终端临床状态通知与实时协同）。</li>
+            <li><strong>顶级三甲医院长期生产运行</strong>：所交付模块已在<strong>瑞金医院</strong>、<strong>仁济医院</strong>、<strong>协和医院</strong>等多家国内头部医院真实肿瘤放疗临床环境中持续稳定运行，历经高可靠医疗场景检验。</li>
+            <li><strong>全栈工程与医疗标准协议集成</strong>：后端采用 <span class="kw">C#</span> / <span class="kw">ASP.NET Core</span> / <span class="kw">ABP Framework</span>（DDD 分层、EF Core、PostgreSQL、Redis、RabbitMQ），前端采用 <span class="kw">Angular</span> / <span class="kw">TypeScript</span> / RxJS，深度对接 <span class="kw">HL7</span> 与 <span class="kw">DICOM</span> 医疗标准协议，打通医院 HIS/PACS/放疗设备临床数据流。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 Education -->
+    <div class="sec" style="margin-bottom: 0;">
+      <div class="sec-head">
+        <div class="sec-title-wrap">
+          <span class="sec-num mono">03</span>
+          <span class="sec-title">教育背景</span>
+        </div>
+        <div class="sec-meta">英国全日制硕士与本科学位 · 2017 – 2021</div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-item">
+          <div class="edu-crest">
+            <img src="../university-of-liverpool.svg" alt="利物浦大学校徽" />
+          </div>
+          <div class="edu-info">
+            <div class="edu-school">利物浦大学（University of Liverpool）</div>
+            <div class="edu-deg">高级计算机科学硕士 · MSc Advanced Computer Science</div>
+            <div class="edu-meta mono">2020 — 2021 · 英国 · <span class="edu-grade">Merit</span></div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-crest">
+            <img src="../staffordshire-university.svg" alt="斯塔福德郡大学校徽" />
+          </div>
+          <div class="edu-info">
+            <div class="edu-school">斯塔福德郡大学（Staffordshire University）</div>
+            <div class="edu-deg">计算机科学学士 · BSc Computing Science</div>
+            <div class="edu-meta mono">2017 — 2020 · 英国 · <span class="edu-grade">Upper Second (2:1)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer mono">
+      <span>董倪豪 · 个人简历（AI 工程师 / 全栈研发）</span>
+      <span>第 1 页 / 共 2 页</span>
+    </footer>
+  </section>
+
+  <!-- ============================= PAGE 2 ============================= -->
+  <section class="page">
+    <div class="p2-header">
+      <span class="left">董倪豪 · NIHAO DONG</span>
+      <span class="right mono">189-1288-1088 · NIHAODONG1621@gmail.com · github.com/TIMPICKLE</span>
+    </div>
+
+    <!-- 04 Selected Open-Source & Personal Projects -->
+    <div class="sec">
+      <div class="sec-head">
+        <div class="sec-title-wrap">
+          <span class="sec-num mono">04</span>
+          <span class="sec-title">代表项目与开源工程</span>
+        </div>
+        <div class="sec-meta mono">SELECTED PROJECTS · 04</div>
+      </div>
+
+      <!-- Project 1: Playbook Studio -->
+      <div class="proj-block">
+        <div>
+          <div class="proj-name">Playbook Studio</div>
+          <div class="proj-tag mono">WebGL 3D · 双引擎 AI · 全栈</div>
+          <div class="proj-links mono">
+            <a class="accent-link" href="https://github.com/TIMPICKLE/playbook-studio-web">GitHub 仓库 ↗</a><br/>
+            <a class="accent-link" href="https://playbook-d8gv8tvxiac9ddb6d-1539632452.ap-shanghai.app.tcloudbase.com/editor/index.html">在线体验版 ↗</a><br/>
+            <a class="accent-link" href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md">AI 架构复盘 ↗</a>
+          </div>
+        </div>
+        <div>
+          <div class="proj-summary">独立设计与实现的美式橄榄球战术工作台，支持 5 人制腰旗与 6–12 人制，集成战术绘制、3D 球场演练、教练讲解台、双引擎 AI 分析与云端协作。</div>
+          <ul class="bullets">
+            <li><strong>双视图战术板与 Coach Film 讲解台</strong>：实现平面画布与 WebGL 3D 数字球场一键切换、传球时序拖轴演练、出手/到达关键帧纵深实测（如 H/Y 3.0 码实时纵深差）及本机投屏提问课件，同时适配桌面与移动端触控工作台。</li>
+            <li><strong>双引擎 AI 架构（纯浏览器内存 BYOK）</strong>：板内 AI 助手支持自然语言改图/布阵/操控讲解台，提供「先预览再应用、可演练微调、单一事务一键撤销」三项安全保障；AI 战局分析免 API Key 即可生成高对比攻防叠图与图面事实简报、召回 13 条双语教练原则，连接多协议模型（OpenAI / Anthropic / DeepSeek / OpenRouter）后输出带可点击证据高亮的条件化推演。</li>
+            <li><strong>Madden 战术库、云端协作与 Agent 一键部署</strong>：内置 13 支 NFL 球队 1,827 套战术（1,056 套可编辑）与 DEPTH CHART；基于 <span class="kw">Cloudflare Worker</span> + <span class="kw">D1</span> 实现角色权限控制与最近 20 版本历史恢复；内置符合开放规范的 <span class="kw">AGENTS.md</span> 与 7 阶段编码 Agent 本地部署 Skill。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project 2: devops-agent-chassis -->
+      <div class="proj-block">
+        <div>
+          <div class="proj-name">devops-agent-chassis</div>
+          <div class="proj-tag mono">Python · Agent 工程底盘</div>
+          <div class="proj-links mono">
+            <a class="accent-link" href="https://github.com/TIMPICKLE/devops-agent-chassis">GitHub 仓库 ↗</a><br/>
+            <a class="accent-link" href="https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/docs/ARCHITECTURE.md">架构文档 ↗</a><br/>
+            <a class="accent-link" href="https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/docs/ROLE_RECIPES.md">角色配方 ↗</a>
+          </div>
+        </div>
+        <div>
+          <div class="proj-summary">面向 DevOps 数字员工的可复用 Agent Harness 底盘，抽象编排控制、外部接入、生命周期知识注入、失败契约与运行时可观测五大工程层。</div>
+          <ul class="bullets">
+            <li><strong>标准库核心与业务解耦</strong>：基于 Python 标准库构建零重依赖运行时，业务载荷与模型/MCP 适配层彻底分离，兼容 OpenAI 与 Anthropic 协议。</li>
+            <li><strong>确定性护栏与角色配方</strong>：内置客观验收标准 <span class="kw">DoneCriteria</span>、工具入口显式权限校验、失败清理回调与并发 ReAct 工具调度；支持版本化的 Azure CodeAgent / SonarQube 角色配方、文件摘要校验与完整执行证据追踪。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project 3: AzureCodeAgent -->
+      <div class="proj-block">
+        <div>
+          <div class="proj-name">AzureCodeAgent</div>
+          <div class="proj-tag mono">Chassis · Claude Code</div>
+          <div class="proj-links mono">
+            <a class="accent-link" href="https://github.com/TIMPICKLE/AzureCodeAgent_Base_Agent_chassis">GitHub 仓库 ↗</a>
+          </div>
+        </div>
+        <div>
+          <ul class="bullets">
+            <li>基于共享底盘构建的受控编码 Agent 工作流：通过 Azure DevOps 工作项评论触发，串联需求解析、LLM 方案规划、<span class="kw">Claude Code</span> 执行改码、本地自动化测试验证与可配置 PR 交付，将业务验收规则与风控边界清晰收敛在应用层。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project 4: SonarQube AutoFlow -->
+      <div class="proj-block">
+        <div>
+          <div class="proj-name">SonarQube AutoFlow</div>
+          <div class="proj-tag mono">MAF · MCP · SonarQube</div>
+          <div class="proj-links mono">
+            <a class="accent-link" href="https://github.com/TIMPICKLE/SonarqubeAutoFlow_MAF">GitHub 仓库 ↗</a>
+          </div>
+        </div>
+        <div>
+          <ul class="bullets">
+            <li>通过 <span class="kw">MCP</span> 连接 SonarQube、Claude Code 与 Azure DevOps 的代码异味自动修复工作流；采用「确定性外层编排 + Agent 驱动修复节点」架构，并完整沉淀从 <span class="kw">LangGraph</span> 迁移至 <span class="kw">Microsoft Agent Framework</span> 的工程方案对比。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 05 Technical Stack Matrix -->
+    <div class="sec">
+      <div class="sec-head">
+        <div class="sec-title-wrap">
+          <span class="sec-num mono">05</span>
+          <span class="sec-title">技术栈与专业能力</span>
+        </div>
+        <div class="sec-meta mono">TECHNICAL STACK</div>
+      </div>
+      <table class="stack-table">
+        <tbody>
+          <tr>
+            <td class="cat">编程语言</td>
+            <td><span class="kw">Python</span> · <span class="kw">TypeScript</span> · <span class="kw">C#</span> · <span class="kw">JavaScript</span> · <span class="kw">SQL</span></td>
+          </tr>
+          <tr>
+            <td class="cat">AI 与 Agent 工程</td>
+            <td><span class="kw">Agent Harnesses</span> · <span class="kw">MCP</span> · <span class="kw">Claude Code</span> · <span class="kw">Codex</span> · <span class="kw">GitHub Copilot</span> · <span class="kw">LangGraph</span> · <span class="kw">Microsoft Agent Framework</span> · <span class="kw">New API</span> · 多 Agent 协作 · 长短期记忆 · 知识图谱 / RAG / 工具检索 · Agent 评测（Evals）</td>
+          </tr>
+          <tr>
+            <td class="cat">全栈与基础架构</td>
+            <td><span class="kw">ASP.NET Core</span> · <span class="kw">ABP Framework (DDD)</span> · <span class="kw">Angular</span> · <span class="kw">WebGL 3D</span> · <span class="kw">Cloudflare Workers / D1</span> · <span class="kw">PostgreSQL</span> · <span class="kw">Redis</span> · <span class="kw">RabbitMQ</span> · <span class="kw">Docker</span> · <span class="kw">Azure DevOps</span> · <span class="kw">飞书机器人</span> · <span class="kw">HL7 / DICOM</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 06 Writing & Beyond -->
+    <div class="sec" style="margin-bottom: 0;">
+      <div class="sec-head">
+        <div class="sec-title-wrap">
+          <span class="sec-num mono">06</span>
+          <span class="sec-title">技术写作与工程沉淀</span>
+        </div>
+        <div class="sec-meta"><a class="accent-link mono" href="https://github.com/TIMPICKLE/tech-blog">TIMPICKLE/tech-blog · 累计 390+ 篇</a></div>
+      </div>
+      <table class="blog-list">
+        <tbody>
+          <tr>
+            <td class="blog-date mono">2026-12-24</td>
+            <td><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-24-webmcp-agent-collaboration-with-dots.md">从 WebMCP 到跨 Agent 协作：如何让任务跨会话继续执行？</a></td>
+            <td class="blog-tag"><span class="blog-pill">解读</span></td>
+          </tr>
+          <tr>
+            <td class="blog-date mono">2026-12-22</td>
+            <td><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-agent-personal-knowledge-base-obsidian-vs-claude-kg.md">给 Agent 建个人知识库怎么选？从 Obsidian 文档图谱到 Claude 实体关系图谱的逻辑与场景拆解</a></td>
+            <td class="blog-tag"><span class="blog-pill orig">原创</span></td>
+          </tr>
+          <tr>
+            <td class="blog-date mono">2026-12-06</td>
+            <td><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md">从一块橄榄球战术板聊起：什么时候用 Loop Agent，什么时候老老实实写流程？</a></td>
+            <td class="blog-tag"><span class="blog-pill orig">原创</span></td>
+          </tr>
+          <tr>
+            <td class="blog-date mono">2026-09-04</td>
+            <td><a href="https://timpickle.blog.csdn.net/article/details/164369841">Agent 的未来属于 Harness，而不只是更强的模型</a></td>
+            <td class="blog-tag"><span class="blog-pill orig">原创</span></td>
+          </tr>
+          <tr>
+            <td class="blog-date mono">2026-08-12</td>
+            <td><a href="https://timpickle.blog.csdn.net/article/details/163698527">AI 智能体评测解密：如何为 Agent 构建可靠、可演进的评测体系</a></td>
+            <td class="blog-tag"><span class="blog-pill orig">原创</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="beyond">
+        <strong>代码之外：</strong>美式橄榄球（Stingers 队员） · 篮球 · 主机游戏（PS5 / NS） · 冰美式（不加糖） · 原创漫画与视觉设计档案（<a class="accent-link mono" href="https://github.com/TIMPICKLE/timpickle-art-works">timpickle-art-works</a>）
+      </div>
+    </div>
+
+    <footer class="page-footer mono">
+      <span>董倪豪 · 个人简历（AI 工程师 / 全栈研发）</span>
+      <span>第 2 页 / 共 2 页</span>
+    </footer>
+  </section>
+
+</body>
+</html>
