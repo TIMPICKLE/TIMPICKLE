@@ -97,13 +97,6 @@ I began in full-stack clinical software development on **WebOIS** (`C#` / `.NET`
   </tbody>
 </table>
 
-<details>
-<summary>Verification snapshot · devops-agent-chassis (September 2026)</summary>
-
-The [September 16 implementation record](https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/changelog/role-recipes-2026-09-16.md) reports **418 passed / 1 skipped** in local regression tests. The [role-recipe CI run](https://github.com/TIMPICKLE/devops-agent-chassis/actions/runs/35044157900) passed Python 3.9 / 3.13 recipe checks and offline reuse checks for existing roles. Enterprise live acceptance and measured productivity gains remain open work.
-
-</details>
-
 <br/>
 
 <a id="experience"></a>

@@ -7,8 +7,8 @@
   <rect x="0" y="0" width="52" height="3.5" fill="#E63946"/>
 
   <!-- Top metadata row -->
-  <text x="0" y="30" fill="#E63946" font-size="12" font-weight="700" letter-spacing="1.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">INDEX · 2026</text>
-  <text x="840" y="30" text-anchor="end" fill="#8B949E" font-size="12" font-weight="500" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">SHANGHAI · 31.23°N 121.47°E</text>
+  <text x="0" y="30" fill="#E63946" font-size="12" font-weight="700" letter-spacing="1.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">AI ENGINEER</text>
+  <text x="840" y="30" text-anchor="end" fill="#8B949E" font-size="12" font-weight="500" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">SHANGHAI, CHINA</text>
 
   <!-- Primary display title -->
   <text x="0" y="84" fill="#F0F2F5" font-size="44" font-weight="800" letter-spacing="-1.2" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">NIHAO DONG</text>
@@ -18,7 +18,7 @@
   <line x1="0" y1="106" x2="840" y2="106" stroke="#30363D" stroke-width="1"/>
 
   <!-- Subtitle & role columns -->
-  <text x="0" y="131" fill="#E6EDF3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">AI Engineer — Agent Harnesses · DevOps Automation · Full-Stack AI</text>
+  <text x="0" y="131" fill="#E6EDF3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">Agent Harnesses · DevOps Automation · Full-Stack AI</text>
   <text x="0" y="151" fill="#8B949E" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">AI Efficiency Program Team · United Imaging Medical Technology</text>
 
   <text x="840" y="131" text-anchor="end" fill="#8B949E" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">github.com/TIMPICKLE</text>
