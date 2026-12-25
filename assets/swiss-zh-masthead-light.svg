@@ -8,7 +8,7 @@
 
   <!-- Top metadata row -->
   <text x="0" y="30" fill="#D62828" font-size="12" font-weight="700" letter-spacing="1.4" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">AI 工程师</text>
-  <text x="840" y="30" text-anchor="end" fill="#57606A" font-size="12" font-weight="500" letter-spacing="1.2" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">中国 · 上海</text>
+  <text x="836" y="30" text-anchor="end" fill="#57606A" font-size="12" font-weight="500" letter-spacing="1.2" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">中国 · 上海</text>
 
   <!-- Primary display title -->
   <text x="0" y="84" fill="#111111" font-size="44" font-weight="800" letter-spacing="-1.2" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">NIHAO DONG</text>
@@ -22,7 +22,7 @@
   <text x="0" y="151" fill="#57606A" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">联影医疗（United Imaging） · AI Efficiency Program Team</text>
 
   <text x="840" y="131" text-anchor="end" fill="#57606A" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">github.com/TIMPICKLE</text>
-  <text x="840" y="151" text-anchor="end" fill="#D62828" font-size="12" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">tech-blog · 390+ 篇技术文章</text>
+  <text x="836" y="151" text-anchor="end" fill="#D62828" font-size="12" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">tech-blog · 390+ 篇技术文章</text>
 
   <!-- Bottom hairline -->
   <line x1="0" y1="163" x2="840" y2="163" stroke="#D0D7DE" stroke-width="1"/>

@@ -21,9 +21,9 @@
 
 <br/>
 
-我专注于面向软件工程工作流的 AI Agent 建设，核心工作围绕模型之外的工程底座（**Agent Harness**）展开——将确定性的流程控制与模型推理分离，构建长短期记忆、工具权限边界、失败契约以及基于外部事实的可验证交付。
+我专注于面向软件工程工作流的 AI Agent 建设，核心工作围绕模型之外的工程底座（<strong>Agent Harness</strong>）展开——将确定性的流程控制与模型推理分离，构建长短期记忆、工具权限边界、失败契约以及基于外部事实的可验证交付。
 
-早期从事医疗软件全栈开发（**WebOIS** Web 肿瘤信息系统，`C#` / `.NET` / `Angular`）；目前就职于上海**联影医疗（United Imaging Medical Technology）**的 **AI Efficiency Program Team**，负责企业级 AI 研发工具治理与教学、内部模型网关二次开发、Azure DevOps × 飞书主动驱动式多 Agent 协作平台，以及美国 FDA 法规情报监测 Agent。
+早期从事医疗软件全栈开发（<strong>WebOIS</strong> Web 肿瘤信息系统，`C#` / `.NET` / `Angular`）；目前就职于上海 <strong>联影医疗（United Imaging Medical Technology）</strong> 的 <strong>AI Efficiency Program Team</strong>，负责企业级 AI 研发工具治理与教学、内部模型网关二次开发、Azure DevOps × 飞书主动驱动式多 Agent 协作平台，以及美国 FDA 法规情报监测 Agent。
 
 <br/>
 
@@ -209,45 +209,45 @@
   <thead>
     <tr>
       <th width="115" align="left">发布日期</th>
-      <th width="635" align="left">文章标题</th>
-      <th width="90" align="center">分类</th>
+      <th width="645" align="left">文章标题</th>
+      <th width="80" align="center">分类</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td width="115"><code>2026&#8209;12&#8209;24</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-24-webmcp-agent-collaboration-with-dots.md">从 WebMCP 到跨 Agent 协作：如何让任务跨会话继续执行？</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-24-webmcp-agent-collaboration-with-dots.md">从 WebMCP 到跨 Agent 协作：如何让任务跨会话继续执行？</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;12&#8209;22</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-agent-personal-knowledge-base-obsidian-vs-claude-kg.md">给 Agent 建个人知识库怎么选？从 Obsidian 文档图谱到 Claude 实体关系图谱的逻辑与场景拆解</a></td>
-      <td width="90" align="center"><code>原创</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-agent-personal-knowledge-base-obsidian-vs-claude-kg.md">给 Agent 建个人知识库怎么选？从 Obsidian 文档图谱到 Claude 实体关系图谱的逻辑与场景拆解</a></td>
+      <td width="80" align="center"><code>原创</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;12&#8209;22</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-knowledge-graph-construction.md">用 Claude 构建知识图谱：从非结构化文本到多跳图谱问答</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-knowledge-graph-construction.md">用 Claude 构建知识图谱：从非结构化文本到多跳图谱问答</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;12&#8209;22</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-tool-search-with-embeddings.md">基于向量嵌入的工具搜索：让 Claude 扩展到数千个工具</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-22-tool-search-with-embeddings.md">基于向量嵌入的工具搜索：让 Claude 扩展到数千个工具</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;12&#8209;16</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrate-subagents-with-dynamic-workflows.md">用动态工作流规模化编排 Subagent</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrate-subagents-with-dynamic-workflows.md">用动态工作流规模化编排 Subagent</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;12&#8209;16</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrator-pattern-plan-big-execute-small.md">编排器模式：大模型做规划，小模型做执行</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-16-orchestrator-pattern-plan-big-execute-small.md">编排器模式：大模型做规划，小模型做执行</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;12&#8209;06</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md">从一块橄榄球战术板聊起：什么时候用 Loop Agent，什么时候老老实实写流程？</a></td>
-      <td width="90" align="center"><code>原创</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md">从一块橄榄球战术板聊起：什么时候用 Loop Agent，什么时候老老实实写流程？</a></td>
+      <td width="80" align="center"><code>原创</code></td>
     </tr>
   </tbody>
 </table>
@@ -259,35 +259,35 @@
   <thead>
     <tr>
       <th width="115" align="left">发布日期</th>
-      <th width="635" align="left">文章标题</th>
-      <th width="90" align="center">分类</th>
+      <th width="645" align="left">文章标题</th>
+      <th width="80" align="center">分类</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td width="115"><code>2026&#8209;11&#8209;25</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-agent-memory-components.md">Agent 记忆的构成要素（The components of agent memory）</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-agent-memory-components.md">Agent 记忆的构成要素（The components of agent memory）</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;11&#8209;25</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-dreaming-with-dynamic-workflow.md">用动态工作流实现 Agent “做梦”机制（Dreaming with a dynamic workflow）</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-dreaming-with-dynamic-workflow.md">用动态工作流实现 Agent “做梦”机制（Dreaming with a dynamic workflow）</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;11&#8209;25</code></td>
-      <td width="635"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-knowledge-wiki-with-dynamic-workflow.md">用动态工作流构建知识 Wiki（Knowledge wiki with a dynamic workflow）</a></td>
-      <td width="90" align="center"><code>译文解读</code></td>
+      <td width="645"><a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-11-25-knowledge-wiki-with-dynamic-workflow.md">用动态工作流构建知识 Wiki（Knowledge wiki with a dynamic workflow）</a></td>
+      <td width="80" align="center"><code>解读</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;09&#8209;04</code></td>
-      <td width="635"><a href="https://timpickle.blog.csdn.net/article/details/164369841">Agent 的未来属于 Harness，而不只是更强的模型</a></td>
-      <td width="90" align="center"><code>CSDN</code></td>
+      <td width="645"><a href="https://timpickle.blog.csdn.net/article/details/164369841">Agent 的未来属于 Harness，而不只是更强的模型</a></td>
+      <td width="80" align="center"><code>CSDN</code></td>
     </tr>
     <tr>
       <td width="115"><code>2026&#8209;08&#8209;12</code></td>
-      <td width="635"><a href="https://timpickle.blog.csdn.net/article/details/163698527">AI 智能体评测解密：如何为 Agent 构建可靠、可演进的评测体系</a></td>
-      <td width="90" align="center"><code>CSDN</code></td>
+      <td width="645"><a href="https://timpickle.blog.csdn.net/article/details/163698527">AI 智能体评测解密：如何为 Agent 构建可靠、可演进的评测体系</a></td>
+      <td width="80" align="center"><code>CSDN</code></td>
     </tr>
   </tbody>
 </table>
