@@ -12,7 +12,7 @@
 
   <!-- Primary display title -->
   <text x="0" y="84" fill="#F0F2F5" font-size="44" font-weight="800" letter-spacing="-1.2" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">NIHAO DONG</text>
-  <text x="292" y="84" fill="#6E7681" font-size="22" font-weight="400" letter-spacing="0.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">/ TIMPICKLE</text>
+  <text x="312" y="84" fill="#6E7681" font-size="22" font-weight="400" letter-spacing="0.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">/ TIMPICKLE</text>
 
   <!-- Mid hairline divider -->
   <line x1="0" y1="106" x2="840" y2="106" stroke="#30363D" stroke-width="1"/>
