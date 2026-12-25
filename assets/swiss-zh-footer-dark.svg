@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="34" viewBox="0 0 840 34" role="img" aria-label="Nihao Dong 页脚">
+  <rect x="0" y="0" width="840" height="1" fill="#30363D"/>
+  <rect x="0" y="15" width="7" height="7" fill="#E63946"/>
+  <text x="16" y="22" fill="#8B949E" font-size="11.5" letter-spacing="1.0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">NIHAO DONG · TIMPICKLE · 上海</text>
+  <text x="840" y="22" text-anchor="end" fill="#6E7681" font-size="11.5" letter-spacing="0.8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">可验证 AGENT · PLAYBOOK STUDIO · STINGERS</text>
+</svg>

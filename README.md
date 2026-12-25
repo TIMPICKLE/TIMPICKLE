@@ -8,6 +8,7 @@
 
 <div align="right">
 <sub>
+<strong>English</strong> · <a href="https://github.com/TIMPICKLE/TIMPICKLE/blob/main/README.zh-CN.md"><strong>简体中文</strong></a> &nbsp;&nbsp;|&nbsp;&nbsp;
 <a href="#selected-work">01 Work</a> &nbsp;·&nbsp;
 <a href="#experience">02 Experience</a> &nbsp;·&nbsp;
 <a href="#education">03 Education</a> &nbsp;·&nbsp;
