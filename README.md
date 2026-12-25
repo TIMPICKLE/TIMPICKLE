@@ -1,226 +1,215 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:667eea,100:764ba2&amp;height=200&amp;section=header&amp;text=Nihao%20Dong&amp;fontSize=50&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20Engineer%20%7C%20Agent%20Harnesses%20%7C%20DevOps%20Automation&amp;descSize=16&amp;descAlignY=58&amp;descAlign=50" width="100%" alt="Nihao Dong — AI Engineer, Agent Harnesses, DevOps Automation"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-masthead-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-masthead-light.svg" />
+  <img src="assets/swiss-masthead-light.svg" width="100%" alt="Nihao Dong — AI Engineer, Agent Harnesses, DevOps Automation" />
+</picture>
+
+<br/>
+
+<div align="right">
+<sub>
+<a href="#selected-work">01 Work</a> &nbsp;·&nbsp;
+<a href="#experience">02 Experience</a> &nbsp;·&nbsp;
+<a href="#education">03 Education</a> &nbsp;·&nbsp;
+<a href="#writing">04 Writing</a> &nbsp;·&nbsp;
+<a href="#stack">05 Stack</a> &nbsp;·&nbsp;
+<a href="https://github.com/TIMPICKLE/tech-blog">Tech Blog ↗</a> &nbsp;·&nbsp;
+<a href="https://blog.csdn.net/dongnihao">CSDN Archive ↗</a>
+</sub>
 </div>
 
 <br/>
 
-<div align="center">
+I build agents for software engineering workflows. My work centers on the **harness around the model** — separating deterministic workflow control from model reasoning, structuring short- and long-term memory, enforcing tool permission boundaries, and verifying outcomes against external facts.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&repeat=true&width=620&height=45&lines=Building+Verifiable+Agent+Workflows;From+Medical+Software+to+Agent+Engineering;Engineering+Harnesses+for+Reliable+Agents)](https://git.io/typing-svg)
+I began in full-stack clinical software development on **WebOIS** (`C#` / `.NET` / `Angular`). Today, I work on the **AI Efficiency Program Team** at **United Imaging Medical Technology** in Shanghai, building proactive multi-agent DevOps workflows, enterprise coding-agent tooling, customized LLM gateway infrastructure, and regulatory intelligence agents.
 
-</div>
+<br/>
 
-<div align="center">
+<a id="selected-work"></a>
 
-[Projects](#selected-projects) · [Writing](#recent-blog-posts) · [Experience](#experience) · [Education](#education) · [Tech Blog](https://github.com/TIMPICKLE/tech-blog)
-
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-```yaml
-name: Nihao Dong
-location: Shanghai, China
-company: United Imaging Medical Technology
-role: AI Efficiency Program Team
-prev_role: Full Stack Engineer @ WebOIS
-focus: Agent Engineering | Agent Harnesses | DevOps Automation
-blog: https://github.com/TIMPICKLE/tech-blog
-```
-
-I build agents for software engineering workflows. My recent work focuses on the harness around the model: orchestration, tools, context, permission boundaries, failure handling, and verifiable outcomes.
-
-I started in full-stack medical software development with C# / .NET and Angular. Today, I work on AI engineering and developer tooling, connecting coding agents to existing DevOps systems and turning project-specific workflows into reusable components.
-
----
-
-## 🔭 Current Focus
-
-- 🤖 **Agent harnesses:** separate workflow control from model reasoning, define tool permissions, and check completion against facts and external state
-- ⚙️ **DevOps automation:** connect Azure DevOps work items and SonarQube issues to planning, code changes, validation, and reviewable pull requests
-- 🧩 **Reusable agent components:** assemble business payloads on a shared runtime, inject versioned knowledge at lifecycle events, and package existing roles as reproducible recipes
-- 🔎 **Verification and observability:** record task traces, tool calls, failure details, and acceptance evidence so results can be inspected and regressions tested
-
----
-
-<a id="selected-projects"></a>
-
-## 🚀 Selected Projects
-
-### [devops-agent-chassis](https://github.com/TIMPICKLE/devops-agent-chassis)
-
-A reusable engineering foundation for DevOps agents, organized around orchestration, connectors, knowledge injection, failure contracts, and observability.
-
-- Python standard-library core with separate business payloads and optional model / MCP integrations
-- Objective `DoneCriteria`, explicit tool-entry permission checks, and registered failure-cleanup callbacks
-- Versioned Azure CodeAgent and SonarQube role recipes with configuration checks, per-project instances, and file-digest checks
-- Runtime evidence, opt-in parallel execution of declared-independent ReAct tools, and OpenAI / Anthropic-compatible model adapters
-
-[Architecture](https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/docs/ARCHITECTURE.md) · [Role recipes](https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/docs/ROLE_RECIPES.md) · [Current capabilities and limits](https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/roadmap/CURRENT_STATE.md)
-
-<details>
-<summary>Verification snapshot · September 2026</summary>
-
-The [September 16 implementation record](https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/changelog/role-recipes-2026-09-16.md) reports **418 passed / 1 skipped** in local regression tests. The [role-recipe CI run](https://github.com/TIMPICKLE/devops-agent-chassis/actions/runs/35044157900) passed Python 3.9 / 3.13 recipe checks and offline reuse checks for existing roles.
-
-These checks cover the documented regression and offline integration scope. Enterprise live acceptance and measured productivity gains remain open work.
-
-</details>
-
-### [AzureCodeAgent · Chassis-based implementation](https://github.com/TIMPICKLE/AzureCodeAgent_Base_Agent_chassis)
-
-A controlled coding-agent workflow triggered by Azure DevOps work-item comments. It assembles task intake, planning, Claude Code execution, local checks, and configurable PR delivery on the shared chassis. Business-specific completion criteria and delivery logic stay in the application layer.
-
-### [SonarQube AutoFlow · Microsoft Agent Framework](https://github.com/TIMPICKLE/SonarqubeAutoFlow_MAF)
-
-A code-smell remediation workflow connecting SonarQube, Claude Code, and Azure DevOps through MCP. The project explores a deterministic outer workflow with an agent-driven repair step, and documents the migration from LangGraph to Microsoft Agent Framework.
-
-### [Playbook Studio](https://github.com/TIMPICKLE/playbook-studio-web)
-
-An independent American football tactical workspace for play design, 3D WebGL rehearsal, Coach Film Room teaching, AI-assisted analysis, and team collaboration (5v5 flag and 6–12 player formats).
-
-- **Flat & 3D digital board + Coach Film Room:** instant switch between flat field and WebGL 3D board, timeline pass rehearsal, release/arrival keyframe depth comparisons, and on-device interactive coaching lessons
-- **Dual-engine AI workspace (browser-memory BYOK):** in-board AI assistant with preview-first editing, rehearsal, and one-click undo, alongside zero-key AI matchup analysis (diagram fact briefs, 13 coaching principles, and conditional scenarios)
-- **Madden library & cloud collaboration:** 13 NFL teams / 1,827 plays (1,056 editable), personnel DEPTH CHARTs, Cloudflare Worker + D1 cloud sync with role-based permissions and 20-version history
-- **Agent-ready local deployment:** ships `AGENTS.md` and a 7-phase Agent Skill (`skills/playbook-studio-local-deploy/SKILL.md`) for automated setup
-
-[Live demo](https://playbook-d8gv8tvxiac9ddb6d-1539632452.ap-shanghai.app.tcloudbase.com/editor/index.html) · [English README](https://github.com/TIMPICKLE/playbook-studio-web/blob/main/README.en.md) · [AI guide](https://github.com/TIMPICKLE/playbook-studio-web/blob/main/docs/AI_GUIDE.en.md) · [Engineering note: Loop Agent vs Workflow](https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md)
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**AI / Agent Engineering**
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft_Agent_Framework-0078D4?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-667EEA?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-
-**Frameworks & Tools**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-
-**Patterns:** ReAct · Plan-and-Execute · RAG
-
-**Also:** ASP.NET Core · ABP Framework · GitHub Copilot
-
-</div>
-
----
-
-<a id="experience"></a>
-
-## 💼 Experience
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-01-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-01-light.svg" />
+  <img src="assets/swiss-sec-01-light.svg" width="100%" alt="01 Selected Work" />
+</picture>
 
 <table>
-  <thead>
-    <tr>
-      <th align="left" colspan="2">
-        <strong>United Imaging Medical Technology</strong> &nbsp;·&nbsp; <sub>Shanghai, China &nbsp;|&nbsp; 2021.12 – Present</sub>
-      </th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
-      <td width="200" valign="top">
-        <strong>2024.12 – Present</strong><br/>
-        <img src="https://img.shields.io/badge/Current_Role-667EEA?style=flat-square" alt="Current Role"/>
-      </td>
-      <td width="640" valign="top">
-        <strong>AI Efficiency Program Team</strong><br/>
-        <sub>AI Engineering &amp; Developer Tooling</sub>
+      <td width="210" valign="top">
+        <strong><a href="https://github.com/TIMPICKLE/playbook-studio-web">Playbook Studio</a></strong><br/>
+        <sub>WebGL 3D · AI · Cloudflare</sub>
         <br/><br/>
-        • Agent Architecture &amp; Harness Engineering<br/>
-        • GitHub Copilot Enterprise Administration &amp; Rollout<br/>
-        • MCP Development &amp; AI Tooling
+        <sub>
+          <a href="https://playbook-d8gv8tvxiac9ddb6d-1539632452.ap-shanghai.app.tcloudbase.com/editor/index.html">Live demo ↗</a><br/>
+          <a href="https://github.com/TIMPICKLE/playbook-studio-web/blob/main/README.en.md">English README ↗</a><br/>
+          <a href="https://github.com/TIMPICKLE/playbook-studio-web/blob/main/docs/AI_GUIDE.en.md">AI feature guide ↗</a><br/>
+          <a href="https://github.com/TIMPICKLE/tech-blog/blob/main/posts/2026-12-06-playbook-studio-loop-agent-vs-workflow.md">Architecture note ↗</a>
+        </sub>
+      </td>
+      <td width="630" valign="top">
+        Independent American football tactical workspace for play design, 3D rehearsal, coaching review, AI-assisted analysis, and team collaboration (5v5 flag and 6–12 player formats).
+        <br/><br/>
+        • <strong>Flat &amp; 3D Board + Coach Film Room:</strong> instant toggle between flat field and WebGL 3D digital board, pass-timing rehearsal, keyframe depth telemetry, and interactive on-device lessons<br/>
+        • <strong>Dual-Engine AI (Browser-Memory BYOK):</strong> preview-first board assistant with one-click undo, plus zero-key matchup analysis with diagram fact briefs, 13 coaching principles, and conditional scenarios<br/>
+        • <strong>Madden Library &amp; Team Sync:</strong> 13 NFL teams / 1,827 plays (1,056 editable), personnel DEPTH CHARTs, Cloudflare Worker + D1 cloud sync with role permissions and 20-version history<br/>
+        • <strong>Agent-Ready Deployment:</strong> ships <code>AGENTS.md</code> and a 7-phase Agent Skill (<code>skills/playbook-studio-local-deploy/SKILL.md</code>) for automated local setup
       </td>
     </tr>
     <tr>
-      <td width="200" valign="top">
-        <strong>2021.12 – 2024.12</strong><br/>
-        <sub>3 years</sub>
-      </td>
-      <td width="640" valign="top">
-        <strong>Full Stack Engineer · WebOIS</strong><br/>
-        <sub>Medical Software Development</sub>
+      <td width="210" valign="top">
+        <strong><a href="https://github.com/TIMPICKLE/devops-agent-chassis">devops-agent-chassis</a></strong><br/>
+        <sub>Python · Stdlib Runtime</sub>
         <br/><br/>
-        • <code>C#</code> / <code>ASP.NET Core</code> / <code>ABP Framework</code><br/>
-        • <code>Angular</code> / <code>TypeScript</code><br/>
-        • <code>HL7</code> / <code>DICOM</code> Medical Protocol Integration
+        <sub>
+          <a href="https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/docs/ARCHITECTURE.md">Architecture ↗</a><br/>
+          <a href="https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/docs/ROLE_RECIPES.md">Role recipes ↗</a><br/>
+          <a href="https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/roadmap/CURRENT_STATE.md">Current state ↗</a>
+        </sub>
+      </td>
+      <td width="630" valign="top">
+        Reusable engineering foundation for DevOps agents organized around orchestration, connectors, knowledge injection, failure contracts, and observability.
+        <br/><br/>
+        • Python standard-library core separating runtime control from business payloads, with optional OpenAI / Anthropic-compatible model and MCP adapters<br/>
+        • Objective <code>DoneCriteria</code>, explicit tool-entry permission checks, registered failure-cleanup callbacks, and opt-in parallel ReAct tool execution<br/>
+        • Versioned Azure CodeAgent and SonarQube role recipes with configuration checks, per-project instances, file-digest verification, and runtime evidence
+      </td>
+    </tr>
+    <tr>
+      <td width="210" valign="top">
+        <strong><a href="https://github.com/TIMPICKLE/AzureCodeAgent_Base_Agent_chassis">AzureCodeAgent</a></strong><br/>
+        <sub>Chassis · Claude Code</sub>
+      </td>
+      <td width="630" valign="top">
+        Controlled coding-agent workflow triggered by Azure DevOps work-item comments. Assembles task intake, planning, Claude Code execution, local verification, and configurable PR delivery on the shared chassis while keeping business criteria in the application layer.
+      </td>
+    </tr>
+    <tr>
+      <td width="210" valign="top">
+        <strong><a href="https://github.com/TIMPICKLE/SonarqubeAutoFlow_MAF">SonarQube AutoFlow</a></strong><br/>
+        <sub>MAF · MCP · SonarQube</sub>
+      </td>
+      <td width="630" valign="top">
+        Code-smell remediation workflow connecting SonarQube, Claude Code, and Azure DevOps through MCP. Pairs a deterministic outer pipeline with an agent-driven repair step and documents the migration from LangGraph to Microsoft Agent Framework.
       </td>
     </tr>
   </tbody>
 </table>
 
----
+<details>
+<summary>Verification snapshot · devops-agent-chassis (September 2026)</summary>
+
+The [September 16 implementation record](https://github.com/TIMPICKLE/devops-agent-chassis/blob/main/changelog/role-recipes-2026-09-16.md) reports **418 passed / 1 skipped** in local regression tests. The [role-recipe CI run](https://github.com/TIMPICKLE/devops-agent-chassis/actions/runs/35044157900) passed Python 3.9 / 3.13 recipe checks and offline reuse checks for existing roles. Enterprise live acceptance and measured productivity gains remain open work.
+
+</details>
+
+<br/>
+
+<a id="experience"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-02-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-02-light.svg" />
+  <img src="assets/swiss-sec-02-light.svg" width="100%" alt="02 Experience" />
+</picture>
+
+<table>
+  <tbody>
+    <tr>
+      <td width="210" valign="top">
+        <strong>2024.12 — Present</strong><br/>
+        <sub>Current · Shanghai</sub>
+        <br/><br/>
+        <sub>United Imaging<br/>Medical Technology</sub>
+      </td>
+      <td width="630" valign="top">
+        <strong>AI Efficiency Program Team</strong><br/>
+        <sub>AI Engineering · Agent Harnesses · Enterprise AI Tooling</sub>
+        <br/><br/>
+        • <strong>AI Tooling Governance, Training &amp; Analytics:</strong> Managed enterprise rollout, developer training, and enablement for <code>GitHub Copilot</code>, <code>Codex</code>, and <code>Claude Code</code>; analyzed internal developer usage data to track adoption and guide enablement strategy<br/>
+        • <strong>LLM Gateway Customization (<code>New API</code>):</strong> Performed secondary development on <code>New API</code> to support dynamic model parameter updates and centralized internal model routing<br/>
+        • <strong>Azure DevOps × Feishu Proactive Agent Team:</strong> Built AI engineering automation for internal <code>Azure DevOps</code> by embedding coding agents and integrating <code>Feishu</code> — enabling multi-agent collaboration, short- and long-term memory persistence, and work-item-driven proactive agent teams alongside reusable <code>MCP</code> tooling<br/>
+        • <strong>FDA Regulatory Intelligence Agent:</strong> Developed a <code>Feishu</code> bot-driven monitoring agent to track U.S. <code>FDA</code> regulatory updates and medical-device intelligence
+      </td>
+    </tr>
+    <tr>
+      <td width="210" valign="top">
+        <strong>2021.12 — 2024.12</strong><br/>
+        <sub>3 years · Shanghai</sub>
+        <br/><br/>
+        <sub>United Imaging<br/>Medical Technology</sub>
+      </td>
+      <td width="630" valign="top">
+        <strong>Full Stack Engineer · WebOIS</strong><br/>
+        <sub>Web Oncology Information System · Clinical Software</sub>
+        <br/><br/>
+        • <strong>Core Clinical Modules:</strong> Designed and delivered the <strong>Personnel Information Management</strong>, <strong>Report Template</strong>, and <strong>Mobile Messaging &amp; Communication</strong> modules for the Web Oncology Information System (<code>WebOIS</code>)<br/>
+        • <strong>Hospital Production Operations:</strong> Deployed and continuously running in clinical production across major hospitals including <strong>Ruijin Hospital</strong>, <strong>Renji Hospital</strong>, and <strong>Peking Union Medical College Hospital (PUMCH)</strong><br/>
+        • <strong>Architecture &amp; Protocols:</strong> Full-stack engineering with <code>C#</code> / <code>ASP.NET Core</code> / <code>ABP Framework</code> and <code>Angular</code> / <code>TypeScript</code>, integrating clinical workflows over <code>HL7</code> and <code>DICOM</code> protocols
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
 
 <a id="education"></a>
 
-## 🎓 Education
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-03-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-03-light.svg" />
+  <img src="assets/swiss-sec-03-light.svg" width="100%" alt="03 Education" />
+</picture>
 
 <table>
   <tbody>
     <tr>
       <td width="90" align="center" valign="middle">
         <a href="https://www.liverpool.ac.uk/">
-          <img src="assets/university-of-liverpool.svg" height="68" alt="University of Liverpool Coat of Arms"/>
+          <img src="assets/university-of-liverpool.svg" height="62" alt="University of Liverpool Coat of Arms" />
         </a>
       </td>
-      <td width="590" valign="middle">
+      <td width="570" valign="middle">
         <strong><a href="https://www.liverpool.ac.uk/">University of Liverpool</a></strong><br/>
         MSc Advanced Computer Science<br/>
-        <sub>2020 – 2021 &nbsp;·&nbsp; United Kingdom</sub>
+        <sub>United Kingdom</sub>
       </td>
-      <td width="160" align="center" valign="middle">
-        <img src="https://img.shields.io/badge/Result-Merit-667EEA?style=flat-square" alt="Merit"/>
+      <td width="180" align="right" valign="middle">
+        <strong>Merit</strong><br/>
+        <sub>2020 — 2021</sub>
       </td>
     </tr>
     <tr>
       <td width="90" align="center" valign="middle">
         <a href="https://www.staffs.ac.uk/">
-          <img src="assets/staffordshire-university.svg" width="54" alt="Staffordshire University Emblem"/>
+          <img src="assets/staffordshire-university.svg" width="48" alt="Staffordshire University Emblem" />
         </a>
       </td>
-      <td width="590" valign="middle">
+      <td width="570" valign="middle">
         <strong><a href="https://www.staffs.ac.uk/">Staffordshire University</a></strong><br/>
         BSc Computing Science<br/>
-        <sub>2017 – 2020 &nbsp;·&nbsp; United Kingdom</sub>
+        <sub>United Kingdom</sub>
       </td>
-      <td width="160" align="center" valign="middle">
-        <img src="https://img.shields.io/badge/Honours-Upper_Second-764BA2?style=flat-square" alt="Upper Second"/>
+      <td width="180" align="right" valign="middle">
+        <strong>Upper Second</strong><br/>
+        <sub>2017 — 2020</sub>
       </td>
     </tr>
   </tbody>
 </table>
 
----
+<br/>
 
-<a id="recent-blog-posts"></a>
+<a id="writing"></a>
 
-## 📝 Recent Blog Posts
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-04-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-04-light.svg" />
+  <img src="assets/swiss-sec-04-light.svg" width="100%" alt="04 Writing" />
+</picture>
 
-I write in Chinese in **[tech-blog](https://github.com/TIMPICKLE/tech-blog)** about agent architecture, harness engineering, dynamic workflows, memory, knowledge graphs, and practical implementation (alongside a 380-post CSDN archive).
+I write in Chinese in **[TIMPICKLE/tech-blog](https://github.com/TIMPICKLE/tech-blog)** on agent architecture, harness engineering, dynamic workflows, memory, knowledge graphs, and production engineering notes (alongside 380 archived CSDN posts).
 
 | Published | Article | Type |
 | --- | --- | :---: |
@@ -245,37 +234,43 @@ I write in Chinese in **[tech-blog](https://github.com/TIMPICKLE/tech-blog)** ab
 
 </details>
 
+<sub><a href="https://github.com/TIMPICKLE/tech-blog"><strong>Browse all 390+ posts in tech-blog ↗</strong></a> &nbsp;·&nbsp; <a href="https://blog.csdn.net/dongnihao">CSDN legacy archive ↗</a></sub>
+
+<br/><br/>
+
+<a id="stack"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-sec-05-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-sec-05-light.svg" />
+  <img src="assets/swiss-sec-05-light.svg" width="100%" alt="05 Stack and Beyond" />
+</picture>
+
+<table>
+  <tbody>
+    <tr>
+      <td width="210" valign="top"><strong>Languages</strong></td>
+      <td width="630"><code>Python</code> &nbsp;·&nbsp; <code>TypeScript</code> &nbsp;·&nbsp; <code>C#</code> &nbsp;·&nbsp; <code>JavaScript</code></td>
+    </tr>
+    <tr>
+      <td width="210" valign="top"><strong>AI &amp; Agent Engineering</strong></td>
+      <td width="630"><code>Agent Harnesses</code> &nbsp;·&nbsp; <code>MCP</code> &nbsp;·&nbsp; <code>Claude Code</code> &nbsp;·&nbsp; <code>Codex</code> &nbsp;·&nbsp; <code>GitHub Copilot</code> &nbsp;·&nbsp; <code>LangGraph</code> &nbsp;·&nbsp; <code>Microsoft Agent Framework</code> &nbsp;·&nbsp; <code>New API</code> &nbsp;·&nbsp; <code>ReAct</code> &nbsp;·&nbsp; <code>Plan-and-Execute</code> &nbsp;·&nbsp; <code>RAG</code></td>
+    </tr>
+    <tr>
+      <td width="210" valign="top"><strong>Frameworks &amp; Platform</strong></td>
+      <td width="630"><code>ASP.NET Core</code> &nbsp;·&nbsp; <code>ABP Framework</code> &nbsp;·&nbsp; <code>Angular</code> &nbsp;·&nbsp; <code>Cloudflare Workers / D1</code> &nbsp;·&nbsp; <code>PostgreSQL</code> &nbsp;·&nbsp; <code>Redis</code> &nbsp;·&nbsp; <code>RabbitMQ</code> &nbsp;·&nbsp; <code>Docker</code> &nbsp;·&nbsp; <code>Azure DevOps</code> &nbsp;·&nbsp; <code>Feishu</code> &nbsp;·&nbsp; <code>HL7 / DICOM</code></td>
+    </tr>
+    <tr>
+      <td width="210" valign="top"><strong>Beyond Code</strong></td>
+      <td width="630">American Football (Stingers) &nbsp;·&nbsp; Basketball &nbsp;·&nbsp; PS5 / NS &nbsp;·&nbsp; Iced Americano (no sugar) &nbsp;·&nbsp; Friday Massage Ritual</td>
+    </tr>
+  </tbody>
+</table>
+
 <br/>
 
-<div align="center">
-
-[![Tech Blog](https://img.shields.io/badge/Tech_Blog-Browse_All_390%2B_Posts-667EEA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TIMPICKLE/tech-blog)
-&nbsp;
-[![CSDN Blog](https://img.shields.io/badge/CSDN-Archive-FC5531?style=for-the-badge)](https://blog.csdn.net/dongnihao)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TIMPICKLE&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117" alt="GitHub Streak"/>
-</div>
-
----
-
-## 🏈 Life Beyond Code
-
-<div align="center">
-
-`🏈 American Football (Stingers)` · `🏀 Basketball` · `🎮 PS5 / NS` · `☕ Iced Americano (no sugar)` · `💆 Friday Massage Ritual`
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=TIMPICKLE&amp;color=667eea&amp;style=flat-square&amp;label=Profile+Views" alt="Profile Views"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:667eea,100:764ba2&amp;height=120&amp;section=footer" width="100%" alt="Purple gradient wave footer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swiss-footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/swiss-footer-light.svg" />
+  <img src="assets/swiss-footer-light.svg" width="100%" alt="Nihao Dong — Shanghai" />
+</picture>
